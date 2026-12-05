@@ -2,7 +2,7 @@
 
 ### Hi, I'm Atif 👋
 
-I build teams, fix how work flows and grow businesses. I'm a Growth Manager for Health Insurance at **Navi**, and earlier worked at **Zomato** and **CARS24**. I also co-founded **Dwelly**. On the side, I build small apps that solve everyday Indian problems.
+I build teams, fix how work flows and grow businesses. I'm a Business Manager at **Navi General Insurance**, and earlier worked at **Zomato** and **CARS24**. I also co-founded **Dwelly**. On the side, I build small apps that solve everyday Indian problems.
 
 **👉 [See my full profile and all 21 apps](https://iamatifayub-hash.github.io)**
 
