@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
 <defs><radialGradient id="g" cx="85%" cy="15%" r="60%"><stop offset="0" stop-color="#7b4bd8" stop-opacity=".55"/><stop offset="1" stop-color="#1d0742" stop-opacity="0"/></radialGradient></defs>
 <rect width="1200" height="320" rx="24" fill="#1d0742"/><rect width="1200" height="320" rx="24" fill="url(#g)"/>
-<g font-family="Roboto, Helvetica, Arial, sans-serif">
+<g font-family="Ubuntu, Helvetica, Arial, sans-serif">
 <text x="64" y="86" fill="#d9c8ff" font-size="18" font-weight="700" letter-spacing="3">GROWTH · OPERATIONS · BUILDER</text>
 <text x="60" y="170" fill="#fff" font-size="84" font-weight="900" letter-spacing="-3">Atif Ayub</text>
 <text x="64" y="222" fill="#d9c8ff" font-size="24" font-weight="300">IIT Guwahati · Zomato · Dwelly · CARS24 · Navi</text>
