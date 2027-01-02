@@ -1,12 +1,12 @@
-<a href="https://iamatifayub.github.io"><img src="banner.svg" alt="Atif Ayub: growth and operations leader, builder of 21 apps" width="100%"></a>
+<a href="https://iamatifayub.github.io"><img src="banner.svg" alt="Atif Ayub: growth and operations leader, builder of multiple apps" width="100%"></a>
 
 ### Hi, I'm Atif 👋
 
 I build teams, fix how work flows and grow businesses. I'm a Business Manager at **Navi General Insurance**, and earlier worked at **Zomato** and **CARS24**. I also co-founded **Dwelly**. On the side, I build small apps that solve everyday Indian problems.
 
-**👉 [See my full profile and all 21 apps](https://iamatifayub.github.io)**
+**👉 [See my full profile and multiple apps](https://iamatifayub.github.io)**
 
-| $30M | 400+ | 11 | 21 |
+| $30M | 400+ | 11 | Multiple |
 | :---: | :---: | :---: | :---: |
 | yearly revenue run rate built at Zomato North East | people led in Navi's collections team | cities launched in one year | live apps built |
 
@@ -21,6 +21,6 @@ I build teams, fix how work flows and grow businesses. I'm a Business Manager at
 | [Tatkal Booking Planner](https://iamatifayub.github.io/tatkal-booking-planner/) | Exact Tatkal time, live countdown and a booking checklist |
 | [NCERT Doubt Solver](https://iamatifayub.github.io/ncert-doubt-solver/) | Snap a textbook question and get the method step by step |
 
-[See all 21 apps →](https://iamatifayub.github.io/#projects)
+[See multiple apps →](https://iamatifayub.github.io/#projects)
 
 🎓 B.Tech, IIT Guwahati · 📍 Bangalore · 💼 [LinkedIn](https://www.linkedin.com/in/iamatifayub)
